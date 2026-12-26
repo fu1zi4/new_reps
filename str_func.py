@@ -1,2 +1,3 @@
 def big_alhp(value):
-    return value.upper
+    """Преобразует строку во все заглавные буквы."""
+    return value.upper()
